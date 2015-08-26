@@ -1,4 +1,5 @@
 # BarcodeScanner Wiki #
+Having struggled with creating a cross-platform plugin for barcode scanning using ManateeWorks barcode scanning component for Android, iOS and Windows Phone 8.1 RT (RT being the key here). I thought it might help someone else with a knee-up to make that code available and discuss it here. Please note that I may use the concept of "plugin" and "service" interchangeably in this Wiki. If you like you're welcome to use the code as needed.
 
 ## BACKGROUND ##
 The purpose of the BarcodeScanner project is:
