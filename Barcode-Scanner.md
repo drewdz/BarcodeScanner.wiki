@@ -34,5 +34,5 @@ The ManateeWorks barcode scanning components for Android and iOS work very simil
 ### BASICS ###
 The Windows Phone component works in much the same way: register codes, user name and activation key. The instead of providing an integrated preview functionality like Android and iOS you have to do this yourself. Once you have the raw grayscale pixel data of an image you can pass this into the Scanner's MWBscanGrayscaleImage method. This method returns an int reflecting the status of the scan. From here you can extract the scan results and get a MWResults object.
 
-### THE MISSING PART ###
-So quite obviously there is a missing part: the part that shows us a neat "view finder" view and collects preview images to pass to the scanning object. I will address this in [The Missing Part](https://github.com/drewdz/BarcodeScanner/wiki/The-Missing-Part).
+### JUMPING THROUGH HOOPS ###
+So quite obviously there is a missing part: the part that shows us a neat "view finder" view and collects preview images to pass to the scanning object. I will address this in [Jumping Through Hoops](https://github.com/drewdz/BarcodeScanner/wiki/The-Missing-Part).
